@@ -1,2 +1,6 @@
-# cache and other artifacts produced by Lean's Lake build tool
+# Advent of Code asks that puzzle inputs and puzzle text not be republished.
+input*.txt
+puzzle.md
+
+# Lake build output, in case a day ever becomes a Lake project
 .lake/
