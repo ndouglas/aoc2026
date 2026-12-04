@@ -3,8 +3,8 @@ import Std
 def roygbv : Array Char := #['r', 'o', 'y', 'g', 'b', 'v']
 
 def distance (a : Char) (b : Char) : Nat := Id.run do
-  let ai ← roygbv.idxOf? a |>.get!
-  let mut bi ← roygbv.idxOf? b |>.get!
+  let ai := roygbv.idxOf? a |>.get!
+  let mut bi := roygbv.idxOf? b |>.get!
   bi := if bi > ai then bi else bi + 6
   return bi - ai
 
